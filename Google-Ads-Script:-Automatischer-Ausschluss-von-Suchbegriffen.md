@@ -1,4 +1,4 @@
-Dieses Skript für Google Ads ermöglicht die automatische Identifikation und den Ausschluss von Suchbegriffen, die mehr als 100 Impressionen aber keine Klicks generiert haben. Durch das Hinzufügen dieser Begriffe als exakte negative Keywords zu einer spezifischen Liste wird die Effizienz der Werbeausgaben optimiert.
+Dieses Skript für Google Ads ermöglicht die automatische Identifikation und den Ausschluss von Suchbegriffen, die mehr als 100 Impressionen aber keine Klicks generiert haben. Durch das Hinzufügen dieser Begriffe als exakte negative Keywords zu einer spezifischen Liste werden Ihrer Zielgruppe genauer getroffen, wodurch Ihre Anzeigenrelevanz kontinuierlich verbessert wird.
 
 ## Hauptfunktionen
 Analyse von Suchbegriffen: Ermittelt Suchbegriffe mit über 100 Impressionen und 0 Klicks.
